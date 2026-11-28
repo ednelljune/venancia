@@ -2758,3 +2758,106 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* Australia Visa Section */
+.australia-visas {
+    padding: 100px 0;
+    background-color: var(--white);
+}
+
+.australia-visas-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.visa-type-card {
+    background: var(--white);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+    text-align: center;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.visa-type-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-medium);
+    border-color: rgba(255, 184, 0, 0.3);
+}
+
+.visa-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, rgba(255, 184, 0, 0.1), rgba(255, 138, 0, 0.1));
+    color: var(--primary-dark);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 0 auto 20px;
+    transition: var(--transition);
+}
+
+.visa-type-card:hover .visa-icon {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: var(--white);
+}
+
+.visa-type-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+    color: var(--dark);
+}
+
+.subclass {
+    font-size: 0.9rem;
+    color: var(--primary-dark);
+    font-weight: 600;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--light-grey);
+}
+
+.visa-features {
+    text-align: left;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.visa-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+    color: var(--dark-grey);
+    line-height: 1.5;
+}
+
+.visa-features li i {
+    color: var(--primary);
+    font-size: 1rem;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+    .australia-visas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .australia-visas {
+        padding: 60px 0;
+    }
+    
+    .australia-visas-grid {
+        grid-template-columns: 1fr;
+    }
+}
